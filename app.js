@@ -35,7 +35,7 @@ var model = prompt("Enter your favorite mobile phone model:");
  // Task : 4
 
  var word = prompt("Enter Country Name");
-var index = word.indexOf("P");
+var index = word.indexOf("n");
 
-document.write("The index of 'P' in " + word + " is: " + index);
+document.write("The index of 'n' in " + word + " is: " + index);
              
